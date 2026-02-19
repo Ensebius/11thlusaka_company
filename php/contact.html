@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - 11th Lusaka Boys' Brigade</title>
+    <meta name="description" content="Contact the Boys' Brigade 11th Lusaka">
+    <meta name="keywords" content="boys, brigade, youth, organization, christian, bb, lusaka, contact, get in touch">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/><circle cx="50" cy="10" r="1" fill="white" opacity="0.1"/><circle cx="10" cy="60" r="1" fill="white" opacity="0.1"/><circle cx="90" cy="40" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Breadcrumb Navigation */
+        .breadcrumb {
+            background: #f8fafc;
+            padding: 15px 40px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .breadcrumb a {
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .breadcrumb a:hover {
+            color: #1e40af;
+        }
+
+        .breadcrumb span {
+            color: #6b7280;
+            margin: 0 10px;
+        }
+
+        /* Content */
+        .content {
+            padding: 40px;
+        }
+
+        .content h2 {
+            color: #1e40af;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .content h2::before {
+            margin-right: 15px;
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            color: #3b82f6;
+        }
+
+        .content h2:nth-of-type(1)::before {
+            content: '\f3c5'; /* map-marker-alt */
+        }
+
+        .content h2:nth-of-type(2)::before {
+            content: '\f095'; /* phone */
+        }
+
+        .content h2:nth-of-type(3)::before {
+            content: '\f1e0'; /* share-alt */
+        }
+
+        .content h2:nth-of-type(4)::before {
+            content: '\f279'; /* map */
+        }
+
+        .content h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #3b82f6, #60a5fa);
+            border-radius: 2px;
+        }
+
+        /* Back to Home Button */
+        .back-home {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(59, 130, 246, 0.3);
+        }
+
+        .back-home:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+            color: white;
+            text-decoration: none;
+        }
+
+        .back-home i {
+            margin-right: 8px;
+        }
+
+        /* Location Section */
+        .location-card {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            border-left: 5px solid #0ea5e9;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .location-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .location-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            display: flex;
+            align-items: center;
+            transition: transform 0.3s ease;
+        }
+
+        .location-item:hover {
+            transform: translateY(-3px);
+        }
+
+        .location-item i {
+            font-size: 1.5rem;
+            color: #0ea5e9;
+            margin-right: 15px;
+            width: 30px;
+        }
+
+        .location-item div {
+            flex: 1;
+        }
+
+        .location-item strong {
+            color: #1e40af;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* Contact Methods */
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .contact-card {
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #3b82f6, #10b981);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-card i {
+            font-size: 3rem;
+            color: #3b82f6;
+            margin-bottom: 20px;
+        }
+
+        .contact-card h3 {
+            color: #1e40af;
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .contact-card p {
+            color: #6b7280;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .contact-card a {
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .contact-card a:hover {
+            color: #1e40af;
+        }
+
+        /* Social Media Section */
+        .social-section {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-left: 5px solid #f59e0b;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            background: white;
+            color: #1e40af;
+            padding: 15px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .social-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            color: #1e40af;
+            text-decoration: none;
+        }
+
+        .social-link i {
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+
+        /* Map Section */
+        .map-section {
+            margin: 30px 0;
+        }
+
+        .map-container {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            border: 3px solid #e5e7eb;
+        }
+
+        iframe {
+            width: 100%;
+            height: 450px;
+            border: 0;
+            filter: grayscale(20%);
+            transition: filter 0.3s ease;
+        }
+
+        iframe:hover {
+            filter: grayscale(0%);
+        }
+
+        /* Get Directions Button */
+        .directions-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            margin: 20px 0 10px;
+            box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+            border: none;
+            cursor: pointer;
+            width: fit-content;
+        }
+
+        .directions-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.4);
+            color: white;
+            text-decoration: none;
+        }
+
+        .directions-btn i {
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+
+        .address-text {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 4px solid #10b981;
+            font-size: 1.1rem;
+        }
+
+        .address-text i {
+            color: #10b981;
+            margin-right: 10px;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            border-left: 5px solid #10b981;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #1e40af;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.4);
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            position: relative;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #60a5fa, #93c5fd);
+        }
+
+        .footer p {
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .footer .motto {
+            font-style: italic;
+            opacity: 0.9;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                border-radius: 10px;
+            }
+
+            .header h1 {
+                font-size: 2.2rem;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .content h2 {
+                font-size: 1.8rem;
+            }
+
+            .contact-methods {
+                grid-template-columns: 1fr;
+            }
+
+            .location-details {
+                grid-template-columns: 1fr;
+            }
+
+            .breadcrumb {
+                padding: 15px 20px;
+            }
+
+            .social-links {
+                justify-content: center;
+            }
+
+            iframe {
+                height: 300px;
+            }
+        }
+
+        /* Loading animation */
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Copy address button */
+        .copy-btn {
+            background: #e5e7eb;
+            color: #4b5563;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            margin-left: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .copy-btn:hover {
+            background: #d1d5db;
+            color: #1f2937;
+        }
+    </style>
+</head>
+<body>
+    <div class="container fade-in">
+        <!-- Header -->
+        <div class="header">
+            <h1>Contact Us</h1>
+            <p>11th Lusaka Boys' Brigade Company</p>
+        </div>
+
+        <!-- Breadcrumb Navigation -->
+        <div class="breadcrumb">
+            <a href="../index.php"><i class="fas fa-home"></i> Home</a>
+            <span>/</span>
+            <span>Contact Us</span>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <!-- Back to Home Button -->
+            <a href="../index.php" class="back-home">
+                <i class="fas fa-arrow-left"></i>
+                Back to Home
+            </a>
+
+            <!-- Our Location Section -->
+            <h2>Our Location</h2>
+            <div class="location-card">
+                <p style="font-size: 1.1rem; color: #4b5563; margin-bottom: 20px;">
+                    Visit us at our headquarters located in the heart of Lusaka. We welcome visitors and new members to join our community.
+                </p>
+                
+                <div class="location-details">
+                    <div class="location-item">
+                        <i class="fas fa-church"></i>
+                        <div>
+                            <strong>Organization</strong>
+                            The Boys' Brigade<br>11th Lusaka Company
+                        </div>
+                    </div>
+                    
+                    <div class="location-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Location</strong>
+                            Lusaka Presbytery<br>Matero Consistory
+                        </div>
+                    </div>
+                    
+                    <div class="location-item">
+                        <i class="fas fa-building"></i>
+                        <div>
+                            <strong>Congregation</strong>
+                            Jordan Congregation<br>United Church of Zambia
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Address with Get Directions Button -->
+                <div class="address-text">
+                    <i class="fas fa-map-pin"></i>
+                    <strong>Full Address:</strong> Jordan Congregation UCZ, J6CP+442 Lusaka, Zambia
+                    <button class="copy-btn" onclick="copyAddress()">
+                        <i class="fas fa-copy"></i> Copy
+                    </button>
+                </div>
+                
+                <a href="https://www.google.com/maps/search/?api=1&query=Jordan+Congregation+UCZ+J6CP%2B442+Lusaka+Zambia" 
+                   target="_blank" 
+                   class="directions-btn">
+                    <i class="fas fa-directions"></i>
+                    Get Directions on Google Maps
+                </a>
+                <p style="margin-top: 10px; color: #6b7280; font-size: 0.9rem;">
+                    <i class="fas fa-external-link-alt"></i> Opens in Google Maps with the exact location
+                </p>
+            </div>
+
+            <!-- Get in Touch Section -->
+            <h2>Get in Touch</h2>
+            <div class="contact-methods">
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>Call us during office hours for inquiries about membership, activities, and events.</p>
+                    <a href="tel:+260XXXXXXXXX">+260 XXX XXX XXX</a>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>Send us an email and we'll get back to you within 24 hours.</p>
+                    <a href="mailto:info@11thlbb.org">info@11thlbb.org</a>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Meeting Times</h3>
+                    <p>Join us for our regular meetings and activities.</p>
+                    <strong style="color: #1e40af;">Sundays: 2:00 PM - 4:00 PM</strong>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h3 style="color: #1e40af; font-size: 1.8rem; margin-bottom: 20px;">
+                    <i class="fas fa-paper-plane" style="margin-right: 10px;"></i>
+                    Send us a Message
+                </h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Tell us how we can help you..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane" style="margin-right: 8px;"></i>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+            <!-- Social Media Section -->
+            <h2>Social Media</h2>
+            <div class="social-section">
+                <p style="font-size: 1.1rem; color: #92400e; margin-bottom: 20px;">
+                    Follow us on social media to stay updated with our latest activities, events, and news.
+                </p>
+                
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=100086898481234" class="social-link">
+                        <i class="fab fa-facebook"></i>
+                        Boys' Brigade 11th Lusaka
+                    </a>
+                    
+                    <a href="#" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                        @11thlbb_lusaka
+                    </a>
+                    
+                    <a href="#" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                        @11thLBB
+                    </a>
+                    
+                    <a href="https://www.youtube.com/@The11thlusakabrigadebrassband" class="social-link">
+                        <i class="fab fa-youtube"></i>
+                        11th Lusaka BB
+                    </a>
+                </div>
+            </div>
+
+            <!-- Find Us on the Map Section -->
+            <h2>Find Us on the Map</h2>
+            <div class="map-section">
+                <p style="font-size: 1.1rem; color: #4b5563; margin-bottom: 20px;">
+                    Located at Jordan Congregation in Matero, we're easily accessible by public transport and private vehicles.
+                </p>
+                
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3847.682656252073!2d28.278504!3d-15.393118!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1941d0e1f08ff1ed%3A0x7ecf6de94da81e16!2sJordan%20Congregation%20UCZ!5e0!3m2!1sen!2szm!4v1700000000000!5m2!1sen!2szm" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                
+                <!-- Additional Directions Button below map -->
+                <div style="text-align: center; margin-top: 20px;">
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=Jordan+Congregation+UCZ+J6CP%2B442+Lusaka+Zambia" 
+                       target="_blank" 
+                       class="directions-btn">
+                        <i class="fas fa-route"></i>
+                        Get Turn-by-Turn Directions
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>&copy; 2025 The Boys' Brigade, 11th Lusaka. All rights reserved.</p>
+            <p class="motto">Sure & Steadfast - Building Tomorrow's Christian Leaders</p>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Add loading animation to contact cards
+        window.addEventListener('load', function() {
+            const cards = document.querySelectorAll('.contact-card, .location-item');
+            cards.forEach((card, index) => {
+                setTimeout(() => {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(20px)';
+                    card.style.transition = 'all 0.6s ease';
+                    
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, 100);
+                }, index * 100);
+            });
+        });
+
+        // Form submission handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const name = formData.get('name');
+            
+            // Show success message (you can replace this with actual form submission)
+            alert(`Thank you ${name}! Your message has been sent. We'll get back to you soon.`);
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Copy address function
+        function copyAddress() {
+            const address = "Jordan Congregation UCZ, J6CP+442 Lusaka, Zambia";
+            navigator.clipboard.writeText(address).then(function() {
+                alert('Address copied to clipboard!');
+            }, function() {
+                alert('Failed to copy address. Please try again.');
+            });
+        }
+    </script>
+</body>
+</html>

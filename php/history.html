@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our History - 11th Lusaka Boys' Brigade</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-section h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-left: 15px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            padding: 10px 15px;
+            border-radius: 20px;
+        }
+
+        .nav-links a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .nav-links a.active {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Mobile Navigation */
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: white;
+            padding: 60px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #3b82f6, #10b981, #f59e0b);
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: #1e40af;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-section h1::before {
+            content: '\f02d';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            color: #3b82f6;
+            margin-right: 20px;
+        }
+
+        .hero-section p {
+            font-size: 1.3rem;
+            color: #6b7280;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Timeline Section */
+        .timeline-section {
+            margin: 40px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1e40af;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .section-header h2::before {
+            content: '\f017';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            color: #3b82f6;
+            margin-right: 15px;
+        }
+
+        .section-header p {
+            font-size: 1.2rem;
+            color: #6b7280;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background: linear-gradient(180deg, #3b82f6, #10b981);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            background: white;
+            border: 4px solid #3b82f6;
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-item.left {
+            left: 0;
+        }
+
+        .timeline-item.right {
+            left: 50%;
+        }
+
+        .timeline-item.right::after {
+            left: -10px;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #3b82f6, #10b981);
+            border-radius: 20px 20px 0 0;
+        }
+
+        .timeline-year {
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+
+        .timeline-title {
+            color: #1e40af;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .timeline-description {
+            color: #4b5563;
+            line-height: 1.6;
+        }
+
+        /* Past Captains Section */
+        .founders-section {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .founders-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #3b82f6, #10b981);
+        }
+
+        .founders-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 1200px) {
+            .founders-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 900px) {
+            .founders-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .founders-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .founder-card {
+            background: #f8fafc;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid #e5e7eb;
+        }
+
+        .founder-card:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.1);
+        }
+
+        .founder-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: #3b82f6;
+            font-size: 2.5rem;
+        }
+
+        .founder-name {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #1e40af;
+            margin-bottom: 5px;
+        }
+
+        .founder-role {
+            color: #6b7280;
+            font-weight: 500;
+            margin-bottom: 15px;
+            line-height: 1.4;
+            font-size: 0.9rem;
+        }
+
+        .founder-description {
+            color: #4b5563;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        /* Achievements Section */
+        .achievements-section {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .achievements-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #3b82f6, #10b981);
+        }
+
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .achievement-card {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border-left: 5px solid #3b82f6;
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.1);
+        }
+
+        .achievement-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            color: white;
+            font-size: 1.8rem;
+        }
+
+        .achievement-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #1e40af;
+            margin-bottom: 10px;
+        }
+
+        .achievement-description {
+            color: #4b5563;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+            position: relative;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #60a5fa, #93c5fd);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .footer p {
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .footer .motto {
+            font-style: italic;
+            opacity: 0.9;
+            font-size: 1.1rem;
+            margin-top: 20px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #93c5fd;
+            transform: translateY(-2px);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .mobile-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: #1e40af;
+                padding: 20px;
+                gap: 10px;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero-section h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .timeline::after {
+                left: 31px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+
+            .timeline-item::after {
+                left: 21px;
+            }
+
+            .timeline-item.right {
+                left: 0%;
+            }
+
+            .achievements-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        /* Loading animation */
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Scroll animations */
+        .timeline-item {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .timeline-item.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <i class="fas fa-shield-alt" style="font-size: 2rem;"></i>
+                <h1>11th Lusaka Boys' Brigade</h1>
+            </div>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.php"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="history.html" class="active"><i class="fas fa-book"></i> History</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                    <li><a href="dashboard.php"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                </ul>
+                <button class="mobile-toggle" onclick="toggleMobileNav()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section fade-in">
+        <div class="hero-content">
+            <h1>Our Rich History</h1>
+            <p>Discover the remarkable journey of the 11th Lusaka Boys' Brigade Company, from its humble beginnings to becoming a cornerstone of youth development in our community.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Timeline Section -->
+        <section class="timeline-section">
+            <div class="section-header">
+                <h2>Our Journey Through Time</h2>
+                <p>Key milestones and achievements that have shaped our company over the years</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1985</div>
+                        <h3 class="timeline-title">Foundation of the Company</h3>
+                        <p class="timeline-description">The 11th Lusaka Boys' Brigade Company was officially established with a vision to develop Christian character and leadership skills among young boys in the community. Started with just 15 boys and 3 dedicated officers.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1990</div>
+                        <h3 class="timeline-title">First Major Achievement</h3>
+                        <p class="timeline-description">Our company won the Regional Drill Competition, marking our first major recognition. This achievement boosted morale and attracted more boys to join our ranks, growing our membership to over 50 boys.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1995</div>
+                        <h3 class="timeline-title">Community Outreach Programs</h3>
+                        <p class="timeline-description">Launched our first community service initiatives, including environmental cleanup campaigns and assistance to elderly community members. These programs became a cornerstone of our company's mission.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2000</div>
+                        <h3 class="timeline-title">New Headquarters</h3>
+                        <p class="timeline-description">Moved to our current headquarters, providing better facilities for training, meetings, and community activities. The new building included a drill hall, classrooms, and administrative offices.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2010</div>
+                        <h3 class="timeline-title">Digital Transformation</h3>
+                        <p class="timeline-description">Embraced technology by implementing digital record-keeping systems and online communication platforms. This modernization improved efficiency and member engagement significantly.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020</div>
+                        <h3 class="timeline-title">Pandemic Resilience</h3>
+                        <p class="timeline-description">Successfully adapted to COVID-19 challenges by implementing virtual meetings and outdoor activities while maintaining safety protocols. Continued community service through food distribution programs.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2025</div>
+                        <h3 class="timeline-title">40th Anniversary</h3>
+                        <p class="timeline-description">Celebrating four decades of service to the community with over 200 alumni who have gone on to become leaders in various fields. Planning expansion programs and new initiatives for the future.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Past Captains Section -->
+        <section class="founders-section">
+            <div class="section-header">
+                <h2>Our Past Captains</h2>
+                <p>Honoring the dedicated leaders who have guided our company through the years</p>
+            </div>
+
+            <div class="founders-grid">
+                <div class="founder-card">
+                    <div class="founder-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="founder-name">Mr. John Mwewa</h3>
+                    <p class="founder-role">Warrant Officer (1986-1987) <br>Captain (1988-1989)</p>
+                    <p class="founder-description">Our inaugural Captain who established the foundation of the company during its formative years, setting the standards for discipline and leadership.</p>
+                </div>
+
+                <div class="founder-card">
+                    <div class="founder-avatar">
+                        <i class="fas fa-flag"></i>
+                    </div>
+                    <h3 class="founder-name">Mr. Charles Musaka</h3>
+                    <p class="founder-role">Warrant Officer (1988-1989)</p>
+                    <p class="founder-description">Served with distinction during a period of growth and consolidation, contributing to the company's early development and structure.</p>
+                </div>
+
+                <div class="founder-card">
+                    <div class="founder-avatar">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3 class="founder-name">Mr. Humpthrey Mulumba</h3>
+                    <p class="founder-role">Warrant Officer (1990-1993) <br>Captain (1996-2002)</p>
+                    <p class="founder-description">Longest-serving captain who guided the company through significant expansion and modernization, overseeing multiple championship wins.</p>
+                </div>
+
+                <div class="founder-card">
+                    <div class="founder-avatar">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="founder-name">Mr. Silwamba Lameck</h3>
+                    <p class="founder-role">Lieutenant & Captain (2003-2006)</p>
+                    <p class="founder-description">Led the company into the new millennium, focusing on community outreach programs and strengthening our service initiatives.</p>
+                </div>
+
+                <div class="founder-card">
+                    <div class="founder-avatar">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="founder-name">Mr. Simon Chanda</h3>
+                    <p class="founder-role">Lieutenant & Captain (2006-2016)</p>
+                    <p class="founder-description">Guided the company for a decade, implementing our digital transformation and expanding educational programs for members.</p>
+                </div>
+
+                <div class="founder-card">
+                    <div class="founder-avatar">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="founder-name">Mr. Ulanda Theo</h3>
+                    <p class="founder-role">Lieutenant & Captain (2017-2020)</p>
+                    <p class="founder-description">Led the company through challenging times, including the COVID-19 pandemic, ensuring continuity and resilience of our programs.</p>
+                </div>
+
+                <div class="founder-card">
+                    <div class="founder-avatar">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3 class="founder-name">Mr. Lawrence Nonde</h3>
+                    <p class="founder-role">Lieutenant & Captain (2021-2022)</p>
+                    <p class="founder-description">Focused on post-pandemic recovery and revitalization of company activities, strengthening alumni relations and community partnerships.</p>
+                </div>
+
+                <div class="founder-card">
+                    <div class="founder-avatar">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="founder-name">Mr. Reuben Banda</h3>
+                    <p class="founder-role">Lieutenant & Captain (2023-Present)</p>
+                    <p class="founder-description">Current Captain leading the company towards our 40th anniversary celebrations and future expansion initiatives, building on our rich legacy.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section class="achievements-section">
+            <div class="section-header">
+                <h2>Our Achievements</h2>
+                <p>Celebrating the milestones and recognitions that mark our journey of excellence</p>
+            </div>
+
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="achievement-title">Regional Champions</h3>
+                    <p class="achievement-description">Multiple regional championship titles in drill competitions, sports events, and community service recognition over the past four decades.</p>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="achievement-title">Educational Excellence</h3>
+                    <p class="achievement-description">Over 95% of our members have completed secondary education, with many going on to universities and professional careers.</p>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3 class="achievement-title">Community Impact</h3>
+                    <p class="achievement-description">Thousands of hours of community service, including environmental projects, elderly care, and youth mentorship programs.</p>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="achievement-title">Alumni Network</h3>
+                    <p class="achievement-description">A strong network of over 200 alumni serving in leadership positions across various sectors in Zambia and beyond.</p>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="achievement-title">National Recognition</h3>
+                    <p class="achievement-description">Received national awards for youth development and community service from the Government of Zambia and Boys' Brigade International.</p>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3 class="achievement-title">Sustainable Growth</h3>
+                    <p class="achievement-description">Consistent growth in membership and programs while maintaining our core values and commitment to excellence in youth development.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3>11th Lusaka Boys' Brigade</h3>
+            <p>&copy; 2025 The Boys' Brigade, 11th Lusaka. All Rights Reserved.</p>
+            <p class="motto">"Sure & Steadfast - Building Tomorrow's Christian Leaders"</p>
+            
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="dashboard.php">Member Portal</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileNav() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Auto-hide mobile nav when clicking outside
+        document.addEventListener('click', function(event) {
+            const navLinks = document.getElementById('navLinks');
+            const mobileToggle = document.querySelector('.mobile-toggle');
+            
+            if (!navLinks.contains(event.target) && !mobileToggle.contains(event.target)) {
+                navLinks.classList.remove('active');
+            }
+        });
+
+        // Animate timeline items on scroll
+        function animateOnScroll() {
+            const timelineItems = document.querySelectorAll('.timeline-item');
+            
+            timelineItems.forEach(item => {
+                const itemTop = item.getBoundingClientRect().top;
+                const itemVisible = 150;
+                
+                if (itemTop < window.innerHeight - itemVisible) {
+                    item.classList.add('animate');
+                }
+            });
+        }
+
+        // Initial check
+        animateOnScroll();
+
+        // Check on scroll
+        window.addEventListener('scroll', animateOnScroll);
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
