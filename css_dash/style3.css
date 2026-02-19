@@ -1,0 +1,117 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+header {
+  
+  height: 60px;
+  background-color: #3D2D13;
+  color: #fff;
+  text-align: center;
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav {
+  background-color: #420D09;
+  color: white;
+  text-align: center;
+  position: fixed;
+  width: 200px;
+  height: calc(100vh - 60px);
+  top: 60px;
+  left: 0;
+  transition: 0.3s;
+  overflow-y: auto; /* Enable scrolling if needed */
+}
+
+nav a {
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+  border-bottom: 1px solid #666;
+}
+
+nav a:hover {
+  color: #007bff;
+}
+
+main {
+  margin-top: 60px;
+  margin-left: 200px; /* Adjust for the width of the nav */
+  padding: 20px;
+}
+
+/* Table styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 12px; /* Increased padding for better readability */
+  text-align: center;
+  font-size: 14px; /* Increased font size for better readability */
+}
+
+th {
+  background-color: #B87333;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2; /* Alternate row background color */
+}
+
+/* Form styles */
+form {
+  max-width: 700px;
+  margin: 0 auto;
+  padding-right: 20px; /* Adjust as needed */
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+select {
+  width: calc(100% - 22px); /* Adjust for the select arrow */
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #45a049;
+}

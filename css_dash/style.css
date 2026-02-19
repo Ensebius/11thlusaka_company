@@ -1,0 +1,196 @@
+body {
+   padding-top: 500px;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+
+}
+html{
+}
+
+header {
+  height: 60px;
+  background-color: #1E90FF;
+  background: ;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 0px; /* Add padding for better visual appeal */
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav {
+  background-color: #87CEEB;
+  color: white;
+  text-align: center;
+  position: fixed;
+  width: 200px;
+  height: 100vh;
+  top: 100px;
+  left: 0;
+  transition: 0.3s;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  display: block;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-bottom: 1px solid #666;
+}
+
+nav a :hover{
+  color: #007bff;
+}
+  nav ul li a.clicked {
+    color: purple; /* Color for the first click */
+  }
+
+  nav ul li a.double-clicked {
+    color: green; /* Color for subsequent clicks */
+  }
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+main {
+  margin-top: 0px;
+  margin-left: 220px; /* Adjust the left margin based on your design */
+  padding: 20px; /* Add padding for better spacing */
+
+
+
+}
+.widget-container {
+  padding-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Create 4 columns with equal width */
+  grid-gap: 20px; /* Add some gap between the widgets */
+}
+
+.widget-contact {
+  padding-top: 50px
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Create 4 columns with equal width */
+  grid-gap: 20px; /* Add some gap between the widgets */
+}
+
+
+
+
+.widget {
+  padding: 5px;
+  box-sizing: border-box;
+  text-decoration: none;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 6px 4px rgba(0, 0, 0, 0.1); /* Add box shadow for a subtle effect */
+  background-color: #ffffff;
+  
+}
+
+.widget-barchart,.widget-piechart {
+  text-align: center;
+  padding: 5px;
+  padding-bottom: 5;
+  box-sizing: border-box;
+  height: 300px;
+  text-decoration: none;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  box-shadow: 0 6px 4px rgba(0, 0, 0, 0.1); /* Add box shadow for a subtle effect */
+  background-color: #ffffff;
+}
+.widget a {
+    text-decoration: none;
+}
+
+.pin {
+      width: 60px;
+      height: 60px;
+      background-image: url('../pic/pin.jpg'); /* Replace with your pin image */
+      background-size: cover;
+      top: 0px;
+      left: 0px;      
+  }
+
+/* Optional: Add media query to adjust layout for smaller screens */
+@media (max-width: 768px) {
+  #PieChartsize,
+  #BarChartsize {
+    width: 100%; /* Adjust width for smaller screens */
+    margin-right: 0; /* Remove margin for smaller screens */
+    margin-bottom: 10px; /* Add margin for spacing between the charts on smaller screens */
+  }
+}
+
+
+table {
+
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+th, td {
+
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color:  #1E90FF;
+  color: white;
+}
+
+/* Add a little more styling for better form appearance */
+form {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px; /* Add padding for better spacing */
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.message {
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        .success {
+            background-color: #dff0d8;
+            color: #3c763d;
+            border: 1px solid #d6e9c6;
+        }
